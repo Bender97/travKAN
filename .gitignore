@@ -1,0 +1,7 @@
+
+log*/
+all*/
+kan_*/
+*.ipynb
+model*/
+__pycache__*/
